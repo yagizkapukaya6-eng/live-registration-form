@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Registration Form</title>
+</head>
+<body>
+  <form id="regForm" novalidate>
+    <h2>Registration Form</h2>
+
+    <div>
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName" name="fullName" />
+    </div>
+
+    <div>
+      <label for="email">Email</label>
+      <input type="text" id="email" name="email" />
+    </div>
+
+    <div>
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" />
+    </div>
+
+    <div>
+      <label for="confirmPassword">Confirm Password</label>
+      <input type="password" id="confirmPassword" name="confirmPassword" />
+    </div>
+
+    <div>
+      <span>Gender</span>
+      <label><input type="radio" name="gender" value="Male" /> Male</label>
+      <label><input type="radio" name="gender" value="Female" /> Female</label>
+      <label><input type="radio" name="gender" value="Other" /> Other</label>
+    </div>
+
+    <div>
+      <label>
+        <input type="checkbox" id="terms" name="terms" />
+        I accept the terms and conditions
+      </label>
+    </div>
+
+    <p id="errorMsg"></p>
+    <button type="submit">Submit</button>
+  </form>
+
+  <div id="resultBox"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
